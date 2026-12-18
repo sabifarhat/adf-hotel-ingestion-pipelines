@@ -1,0 +1,16 @@
+{
+	"name": "db-de-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "canadacentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "f71f86ca-0f4f-4bad-816d-3591b713678d",
+		"tenantId": "deb0e054-5bb4-4519-b4da-886f23fc792b"
+	}
+}
